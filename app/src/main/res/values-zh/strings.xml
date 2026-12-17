@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Q彈桌布</string>
+    <string name="wallpaper_desc">用手指撥動或傾斜手機，照片會跟著晃動</string>
+    <string name="no_picker">找不到可以選擇照片的 App</string>
+    <string name="no_live_wallpaper">這支手機不支援動態桌布</string>
+    <string name="no_browser">找不到可以開啟連結的 App</string>
+</resources>

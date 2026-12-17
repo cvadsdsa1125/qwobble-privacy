@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jiggly Wallpaper</string>
+    <string name="wallpaper_desc">Swipe or tilt your phone to make the photo jiggle</string>
+    <string name="no_picker">Couldn\'t find an app to choose photos</string>
+    <string name="no_live_wallpaper">This phone doesn\'t support live wallpapers</string>
+    <string name="no_browser">Couldn\'t find an app to open the link</string>
+</resources>
