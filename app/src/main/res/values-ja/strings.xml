@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">ぷるぷる壁紙</string>
-    <string name="wallpaper_desc">指でなでたりスマホを傾けたりすると写真が揺れます</string>
-    <string name="no_picker">写真を選べるアプリが見つかりません</string>
-    <string name="no_live_wallpaper">このスマホはライブ壁紙に対応していません</string>
-    <string name="no_browser">リンクを開けるアプリが見つかりません</string>
-</resources>
